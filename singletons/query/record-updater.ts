@@ -80,7 +80,7 @@ export default class RecordUpdater {
 		return this;
 	}
 
-	set (column: Column, value: Value): this {
+	set (column: Column, value: Value | WrappedValue): this {
 		this.#set.push({ column, value });
 		return this;
 	}
